@@ -1,5 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+:root {
+  --first-color: #46351d;
+  --second-color: #646f4b;
+  --third-color: #839d9a;
+  --fourth-color: #7bb2d9;
+  --fifth-color: #bfd2bf;
+}
+
+body {
+  background: var(--first-color);
+}
+main {
+  text-align: center;
+  margin: 20px;
+}
+h1 {
+  color: var(--third-color);
+}
+p {
+  color: var(--second-color);
+  margin: 20px 0;
+}
+#newGame,
+#resetBtn {
+  color: var(--second-color);
+  background-color: var(--fourth-color);
+  border: none;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.boxes {
+  height: 150px;
+  width: 150px;
+  border-radius: 20px;
+  background-color: var(--second-color);
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
