@@ -57,3 +57,30 @@ h1 {
   border: none;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
+
+/* Reponsive */
+@media (max-width: 660px) {
+  .boxes {
+    font-size: 80px;
+    height: 110px;
+    width: 110px;
+    border-radius: 10px;
+  }
+  #winMsg {
+    color: var(--second-color);
+
+    font-size: 30px;
+  }
+}
+@media (max-width: 400px) {
+  .boxes {
+    font-size: 70px;
+    height: 80px;
+    width: 80px;
+  }
+  #winMsg {
+    color: var(--second-color);
+
+    font-size: 20px;
+  }
+}
