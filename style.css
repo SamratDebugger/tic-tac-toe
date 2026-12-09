@@ -23,14 +23,17 @@ main {
 }
 h1 {
   color: var(--third-color);
-}
-p {
-  color: var(--second-color);
   margin: 20px 0;
 }
-#newGame,
-#resetBtn {
+#winMsg {
   color: var(--second-color);
+  margin: 20px 0;
+  display: none;
+  font-size: 50px;
+}
+
+#resetGame {
+  color: var(--first-color);
   background-color: var(--fourth-color);
   border: none;
   padding: 20px;
@@ -46,6 +49,7 @@ p {
   gap: 20px;
 }
 .boxes {
+  font-size: 100px;
   height: 150px;
   width: 150px;
   border-radius: 20px;
